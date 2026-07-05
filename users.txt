@@ -1,0 +1,8 @@
+admin,123,Admin
+user,123,Customer
+mmm,234,Customer
+user,123,Customer
+mm,78,Customer
+Maryam,1234,Customer
+Sana,123456,Customer
+Sana,123456,Customer

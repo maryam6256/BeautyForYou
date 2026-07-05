@@ -1,0 +1,4 @@
+P01,Glow Serum 30ml,2400.0,Serums
+P02,Rose Water Toner,850.0,Toners
+P03,SPF 50 Sunscreen,1600.0,Suncare
+P01,Serum,20000.0,dry skin
